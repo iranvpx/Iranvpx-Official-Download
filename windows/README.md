@@ -1,11 +1,8 @@
 # Windows Builds
 
-Download the compiled Windows builds for IRANVPX.
+Download the compiled Windows builds for IRANVPX **(Beta 1)**.
 
 ## Latest
 
-Download the compiled ARM64 portable build directly:
-
-[IRANVPX.Portable.ARM64.Beta 0.0.1.exe](https://github.com/iranvpx/iranvpx-downloads/releases/download/latest/IRANVPX.Portable.ARM64.BetaV1.exe)
-
-64-bit and 32-bit portable builds will be added here as they are released.
+* **Windows 32-bit / 64-bit:** [IRANVPX Windows (Beta 1) — Download](https://github.com/iranvpx/Iranvpx-Official-Download/releases/latest/download/IRANVPX.Windows.32bit-64bit.Beta-1.exe)
+* **Windows ARM64 (Portable):** [IRANVPX Windows ARM64 (Beta 1) — Download](https://github.com/iranvpx/Iranvpx-Official-Download/releases/latest/download/IRANVPX.Windows.ARM64.Beta-1.exe)
